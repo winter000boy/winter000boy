@@ -11,7 +11,9 @@
   <a href="mailto:sharmajidurgesh04@gmail.com"><img src="./assets/btn-email.svg" alt="Email" /></a>
 </p>
 
-<br />
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=winter000boy&amp;label=Profile%20views&amp;color=3DDC97&amp;style=flat-square" alt="Profile views" />
+</p>
 
 <table>
   <tr>
